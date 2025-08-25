@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Amazon Cart</title>
+  <link rel="shortcut icon" href="./AmazonImages/android-chrome-192x192.png" type="image/x-icon">
+  <link rel="stylesheet" href="./AmazonStyle.css">
+  <link rel="stylesheet" href="./AmazonImages/fontawesome-free-6.7.2-web/fontawesome-free-6.7.2-web/css/all.min.css">
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #eaeded;
+    }
+
+    .navbar {
+      background-color: #131921;
+      color: white;
+      padding: 10px 20px;
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      font-size: 14px;
+    }
+
+    .navbar span {
+      cursor: pointer;
+    }
+
+    .cart-container {
+      background-color: white;
+      margin: 20px;
+      padding: 30px;
+      text-align: center;
+      border-radius: 8px;
+    }
+
+    .cart-image {
+      width: 200px;
+      margin-bottom: 20px;
+    }
+
+    .cart-title {
+      font-size: 24px;
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+
+    .cart-links {
+      color: #007185;
+      font-size: 14px;
+      margin-bottom: 20px;
+      display: block;
+      text-decoration: none;
+    }
+
+    .button-container {
+      margin-top: 10px;
+    }
+
+    .button-container button {
+      padding: 10px 20px;
+      margin: 5px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 14px;
+    }
+
+    .sign-in {
+      background-color: #FFD814;
+    }
+
+    .sign-up {
+      background-color: white;
+      border: 1px solid #888;
+    }
+
+    .note {
+      font-size: 12px;
+      color: #555;
+      text-align: center;
+      margin: 40px 20px;
+    }
+
+    .note a {
+      color: #007185;
+      text-decoration: none;
+    }
+
+    .note a:hover {
+      text-decoration: underline;
+    }
+
+    
+    /* NavBar */
+    *{
+    margin: 0px;
+    padding: 0px;
+    font-family: Arial, Helvetica, sans-serif;
+    border: border-box;
+}
+
+.NavBar{
+    height: 65px;
+    width:100%;
+    background-color: #0f1111;
+    color: white;
+    display: flex;
+    justify-content:space-around;
+    align-items: center;
+}
+
+.nav-logo{
+    display: flex;
+    height: 60px;
+    width:115px;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.logo{
+    background-image: url("./AmazonImages/Amazon-Logo.jpg");
+    background-size:cover;
+    height: 60px;
+    width: 100%;
+}
+.border{
+    border: 1.5px solid transparent;
+}
+
+.border:hover{
+    border: 1.2px solid white;
+}
+/* .nav-address{
+    height:60px;
+    align-items: center;
+} */
+
+.loc-icon{
+    display: flex;
+    align-items: center;
+
+}
+
+.add-first{
+    font-size: 12px;
+    margin-left: 17px;
+    color: #cccccc;
+}
+
+.add-second{
+    font-size: 1rem;
+    font-weight: 700;
+    margin-left: 5px;
+}
+
+/*Search Bar*/
+
+.search_bar{
+    display: flex;
+    height: 40px;
+    width: 820px;
+    border: 2px solid transparent;
+}
+
+.search_bar:hover{
+    border: 3px solid #febd68;
+    border-radius: 8px;
+}
+
+.inputbox{
+    width: 100%;
+    font-size: 1rem;
+    border: none;
+}
+
+.searchIcon
+{
+    width: 45px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.2rem;
+    border-top-right-radius: 5px ;
+    border-bottom-right-radius:5px ;
+    background-color: #febd68;
+    color: #0f1111;
+
+}
+
+.search-select{
+    background-color:#f3f3f3;
+    border-top-left-radius: 5px ;
+    border-bottom-left-radius:5px ;
+    width: 50px;
+    text-align: center;
+    border: none;
+}
+
+/*box 4*/
+
+.signIn1{
+    font-size: 12px;
+}
+
+
+.signIn2{
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.cart{
+    display: flex;
+}
+.cart i{
+    font-size: 30px;
+}
+
+.cart p{
+    margin-top: 12px;
+    font-size: 14px;
+    font-weight: 700;
+}
+  </style>
+</head>
+<body>
+  
+  <div class="NavBar">
+
+            <div class="nav-logo border">
+                <div class="logo"></div>
+            </div>
+
+                <div class="nav-address border">
+                    <p class="add-first">Deliver to</p>
+                    <div class="loc-icon">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <p class="add-second">India</p>
+                    </div>
+                </div>
+
+                <div class="search_bar">
+                    <select name="" id="" class="search-select">
+                        <option value="">All</option>
+                    </select>
+                    <input class="inputbox" type="text" placeholder=" Search Amazon">
+                    <div class="searchIcon">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                    </div>
+                </div>
+
+                <div class="SignIn border">
+                    <a href="./SignInPage.html" style="color: white;">
+                        <p class="signIn1">Hello,sign in</p>
+                        <p class="signIn2">Accounts&Lists</p>
+                    </a>
+                </div>
+
+                <div class="orders border">
+                    <p class="signIn1">Returns</p>
+                    <p class="signIn2">& Orders</p>
+                </div>
+                
+                <div class="cart border">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <p>Cart</p>
+                </div>
+
+        </div>
+  <div class="navbar">
+    <span>☰ All</span>
+    <span>Today's Deals</span>
+    <span>Registry</span>
+    <span>Prime Video</span>
+    <span>Gift Cards</span>
+    <span>Customer Service</span>
+    <span>Sell</span>
+  </div>
+
+  <div class="cart-container">
+    <img src="https://m.media-amazon.com/images/G/01/cart/empty/kettle-desaturated._CB448597212_.svg" alt="Cart Empty" class="cart-image">
+
+    <div class="cart-title">Your Amazon Cart is empty</div>
+
+    <a href="./index.html" class="cart-links">Shop today's deals</a>
+
+    <div class="button-container">
+      <button class="sign-in" onclick="SignIN()">Sign in to your account</button>
+      <button class="sign-up" onclick="alert('Redirecting to Sign Up')">Sign up now</button>
+    </div>
+  </div>
+
+  <div class="note">
+    The price and availability of items at Amazon.com are subject to change. The Cart is a temporary place to store a list of your items and reflects each item's most recent price. 
+    <a href="#">Learn more</a><br>
+    Do you have a gift card or promotional code? We'll ask you to enter your claim code when it's time to pay.
+  </div>
+   <script>
+     function SignIN() {
+         window.location.href = "SignInPage.html"
+     }
+   </script>
+</body>
+</html>
